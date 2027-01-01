@@ -1,0 +1,17 @@
+Designator,Value,Footprint,Qty,Part_Example,Notes
+U1,MC14504B,SOIC-16,1,MC14504BDR2G,9V level shifter (D1 D2 D3 CSYNC) - MODE pin 13 tied to VDD (9V)
+U2,MC14504B,SOIC-16,1,MC14504BDR2G,16V level shifter (S1 S2 S3 S4 S5 DCLK) - MODE pin 13 tied to VDD (16V)
+Q1 Q4,AO3400A,SOT-23,2,AO3400A,Low-side N-MOSFET for F3/F5 gate drive
+Q2 Q3,AO3401A,SOT-23,2,AO3401A,High-side P-MOSFET for F3/F5 - Pin2=Source(+16V) Pin3=Drain(OUT)
+D3 D4,BAT54 / 1N4148,SOD-323 / SOT-23,2,BAT54W,Gate clamp diode (Anode to Q2/Q3 Gate - Cathode to +16V)
+R5 R10 R14 R15,10k,0805,4,RC0805FR-0710KL,Gate pull-downs (Q1/Q4) and output bleed resistors (F3/F5)
+R6 R7 R11 R12,1k,0805,4,RC0805FR-071KL,Drain pull-ups (Q1/Q4) and RC timeout pull-ups (tau = 1k*10nF = 10us)
+R8 R9,2.7R,0805,2,RC0805JR-072R7L,16V series snubber/current-limit resistors for F3/F5
+R13 R16,100R,0805,2,RC0805FR-07100RL,ESP32-S3 gate series resistors for Q1/Q4
+C9 C10 C11 C12,10nF 50V X7R,0805,4,CL21B103KBANNNC,AC pulse-limiter caps (C9/C12) and output EMI caps (C10/C11)
+C5 C6 C7 C8 C13,100nF 50V X7R,0805,5,CL21B104KBCNNNC,IC and rail decoupling caps (3.3V / 9V / 16V)
+C_BULK,220uF 25V Low-ESR,Radial / SMD,1,Nichicon / Panasonic,Bulk 16V capacitor directly beside Q2/Q3
+J_MCU,PinHeader 1x16 2.54mm,TH 2.54mm,1,Generic,Connection to ESP32-S3 DevKit (GPIO4..16 + 3.3V + GND)
+J_CART,Pogo Pins P50-B1,16-pad HP63 jig,16,P50-B1 / P75-E2,Spring contacts to HP 123/302/63 cartridge
+PSU_9V,DC-DC 9.0V 1A,Module or HX3608,1,MP1584 / MT3608 / HX3608,9.0V rail for U1 (D1-D3 CSYNC)
+PSU_16V,DC-DC 16.0V 2A,Module or HX3608,1,XL4015 / MT3608 / HX3608,16.0V rail for U2 and F3/F5 firing
