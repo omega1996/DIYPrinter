@@ -1,0 +1,43 @@
+# Local reference files (third-party press photos / raw notes)
+docs/reference/
+Open-printer-parts.jpg
+RESEARCH_AND_BOM.md
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# KiCad temporary & backup files
+*-backups/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.lck
+~*.lck
+_autosave-*
+fp-info-cache
+*.dsn
+*.ses
+
+# PlatformIO / ESP-IDF / CMake build artifacts
+.pio/
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+
+# CAD temporary / backup files
+*.FCBak
+*.FCStd1
+*.step.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

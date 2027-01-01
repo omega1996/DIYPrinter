@@ -1,0 +1,35 @@
+Stage,Category,Part Name,Specification,Qty,Est_USD,Source_Type,Notes
+Stage 0,Consumables,HP Ink Cartridge (Black),HP 123 / 302 / 63 / 803 Black (F6V17AE / F6U66AE),1,15,Off-the-shelf,Start with 1 black cartridge for bench testing
+Stage 0,Electronics,ESP32-S3 Board/Module,ESP32-S3-WROOM-1-N16R8 (16MB Flash / 8MB PSRAM),1,7,Off-the-shelf,Already owned by author
+Stage 0,Electronics,Pogo Pins,P50-B1 (0.68mm) or P75-E2 / SMD pogo pins (5-16mm),50,7,Off-the-shelf,16 per cartridge + spares
+Stage 0,Electronics,Level Shifters & MOSFETs,MC14504B (SOIC-16) / TC4427 / AO3401 / 2N7002 / 74HC123,1,8,Off-the-shelf,3.3V to 9V/16V + hardware >10us pulse protection
+Stage 0,Electronics,DC-DC Buck Converters,24V->5V 3A + 24V->16V 2A + 24V->9V 1A,3,7,Off-the-shelf,Clean rails for logic (5V), data (9V), firing (16V)
+Stage 0,Electronics,Power Supply,24V DC 3A-4A (72-96W) 5.5x2.1mm jack,1,12,Off-the-shelf,Main power supply
+Stage 1,Frame,2020 Aluminum Extrusion,20x20mm T-slot/V-slot length 480mm,3,15,Off-the-shelf,Cut to length from China/local shop
+Stage 1,Frame,Aluminum Angle / Flat Bar,25x25x2mm angle or 30x2mm bar length 400mm,2,5,Off-the-shelf,Hardware store - platen & cutter slot
+Stage 1,Frame,T-Nuts M5 & M3,2020 profile T-nuts (30x M5 + 12x M3),42,5,Off-the-shelf,Mounting 3D-printed brackets and MGN12 rail
+Stage 1,Mechanics,Linear Rail MGN12H,MGN12H 450mm rail + 2x MGN12H carriages,1,22,Off-the-shelf,X-axis print carriage + cutter carriage
+Stage 1,Mechanics,Paper Feed Shaft,8mm x 450mm hardened chrome steel shaft (h6),1,7,Off-the-shelf,Y-axis paper feed roller shaft
+Stage 1,Mechanics,Shaft & Roll Bearings,608ZZ (8x22x7mm) or KFL08 pillow blocks,4,4,Off-the-shelf,2x paper feed shaft + 2x paper roll holder
+Stage 1,Mechanics,Feed Roller Silicone Sleeves,Silicone/PU tubing ID 7-7.5mm OD 14-16mm Shore 50-60A,1,4,Off-the-shelf,Cut into 3-4 sleeves (18mm each) for feed shaft
+Stage 1,Mechanics,Pinch Rollers,624ZZ bearings with silicone sleeves + springs 5x15mm,4,4,Off-the-shelf,Press paper against feed shaft
+Stage 1,Mechanics,GT2 Timing Belt (X),GT2 6mm open fiberglass belt length 1000mm,1,4,Off-the-shelf,Carriage belt drive
+Stage 1,Mechanics,GT2 Drive Pulley & Idler (X),1x GT2 20T 5mm bore + 1x GT2 20T toothed idler,2,4,Off-the-shelf,X-axis drive & tensioner
+Stage 1,Mechanics,GT2 1:3 Reduction Kit (Y),GT2 20T (5mm) + GT2 60T (8mm) + closed belt GT2-200mm,1,8,Off-the-shelf,High-torque precise paper feed
+Stage 1,Mechanics,Stepper Motors,NEMA 17 compact 42x42x34mm (1.8 or 0.9 deg) + cables,2,20,Off-the-shelf,1x X-axis + 1x Y-axis
+Stage 1,Mechanics,Stepper Drivers,TMC2209 v1.2/v1.3 StepStick (UART),2,7,Off-the-shelf,Silent microstepping + optional sensorless homing
+Stage 1,Hardware,Fasteners & Heat-Set Inserts,M3/M5 DIN 912 screw kit + 50x M3x5x4.2 brass inserts,1,10,Off-the-shelf,Assembly hardware
+Stage 1,3D Print,FDM Filament,PETG or ABS/ASA 1kg spool,1,15,Off-the-shelf,All printed frame joints, carriage, roll holder, cutter
+Stage 2,Electronics,Custom KiCad PCBs,Mainboard + Cartridge Board (2-layer FR4, 5+5 pcs),2,20,PCB Fab (JLCPCB),Open-source KiCad designs in hardware/
+Stage 2,Electronics,FFC Ribbon Cable & ZIF,24-pin or 30-pin FFC 1.0mm pitch 500-600mm + ZIF sockets,2,5,Off-the-shelf,Flexible link between Mainboard and Carriage
+Stage 2,Electronics,Optical Paper Sensor,QRE1113 or ITR8307 reflective optocoupler,2,2,Off-the-shelf,Paper edge & presence detection
+Stage 2,Electronics,I2C GPIO Expander,PCF8574 or TCA9555,1,1,Off-the-shelf,UI & control pin expansion for ESP32-S3
+Stage 2,Electronics,TFT LCD Display,Waveshare 1.47in 172x320 IPS SPI (ST7789V3),1,9,Off-the-shelf,Status UI & calibration menu
+Stage 2,Electronics,Rotary Encoder,EC11 D-shaft 15mm with push switch,1,1,Off-the-shelf,UI jogger wheel
+Stage 3,Mechanics,Rotary Cutter Blade,Olfa RB28 (28mm rotary blade),1,5,Off-the-shelf,Automatic roll paper cutter
+Stage 3,Mechanics,Neodymium Magnets,5x5mm cylinder N35-N52,4,1,Off-the-shelf,Magnetic cutter carriage coupling
+Stage 3,Mechanics,Waste Ink Sponge,Melamine / PU porous sponge 40x25x10mm,1,1,Off-the-shelf,Nozzle spitoon / parking pad
+Stage 3,Consumables,HP Ink Cartridge (Tri-Color),HP 123 / 302 / 63 / 803 Color (F6V16AE / F6U65AE),1,20,Off-the-shelf,Optional color printing
+Stage 3,Consumables,Refill Ink Kit,CMYK 4x100ml HP thermal dye/pigment + syringes + clip,1,15,Off-the-shelf,InkTec H8940 / OCP / Ink-Mate
+Stage 3,Consumables,Plotter Paper Roll,297mm x 50m 80gsm bond paper roll (2in / 50.8mm core),1,6,Off-the-shelf,Continuous banners & custom sheets
+Stage 4 (Optional),Electronics,Linux Print Server SBC,Orange Pi Zero 2W 1GB (optional CUPS/PDF server),0,20,Off-the-shelf,Optional expansion via UART/USB header
